@@ -1,9 +1,5 @@
 ### Name
 **Decided: Trial of Maegi**
-There are several suggestions, and we think it can be decided later.
-- Nightmare
-- LOVE(Level Of Violence)
-- IVDICIVM VENIET
 
 ### Story
 In a magic world, you, an Apprentice, want to join a magician association called the Night. The president of the association, a Dreamcreator, assigns you a task, which is to seal some magical objects that are out of control. Then you have to cross through three portals created by a Traveller to the dungeon where stores the sealed objects are. In the dungeon, you need to battle with three magical objects, including the Parapsychologist's Mirror, the Star Sceptre, and the Bloodstained Armor. If you failed to beat the objects, then you are contaminated. You can constantly beat the boss to earn coins. And you can go to the magic field on the ground to practice your battling skills in a dream, where you have infinite lives. If you have been successful in sealing all objects, the task is done and you are a member of the association. 
